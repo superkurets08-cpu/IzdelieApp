@@ -51,6 +51,21 @@ namespace IzdelieApp
     {
         static void Main(string[] args)
         {
+            Console.WriteLine("=== PRAKTICHESKAYA RABOTA №1. VARIANT 5 ===");
+            Console.WriteLine("=== Klass: Izdelie ===\n");
+
+            Console.WriteLine("1. Konstruktor po umolchaniyu:");
+            Izdelie izdelie1 = new Izdelie();
+            izdelie1.PrintInfo();
+
+            Console.WriteLine("2. Izmenenie cherez svojstva:");
+            izdelie1.Name = "Bolt M8";
+            izdelie1.Cipher = "A-101";
+            izdelie1.Quantity = 500;
+            izdelie1.PrintInfo();
+
+            Console.WriteLine("Programma zavershena. Nazhmite lyubuyu klavishu...");
+            Console.ReadKey();
         }
     }
 }
